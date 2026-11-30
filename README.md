@@ -186,3 +186,9 @@ npm run dev       # http://localhost:5173
 - Logo, share image, photographs and 3D renders: made for this project.
 
 License: [MIT](LICENSE).
+
+## For maintainers
+
+Continuing this project after the contest? Start with [AGENTS.md](AGENTS.md) for the rules, the exact commands and the next task, then read [docs/](docs/) (PRD, architecture, business process, workflow, blueprint, history).
+MVP 1 status, checked 1 December 2026: not reached (65%); 6 of 9 features pass, and there is no real mainnet transaction yet. Details and next tasks: [docs/BLUEPRINT.md](docs/BLUEPRINT.md).
+Submitted to BCH BLAZE 2026, Mainnet Track, on 20 November 2026; not among the winners announced on 28 November 2026.
